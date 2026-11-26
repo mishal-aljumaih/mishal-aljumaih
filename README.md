@@ -5,10 +5,9 @@
 ### Computer Science Student · Web Development · Software Engineering
 
 <p>
-  <a href="https://github.com/mishal-aljumaih"><img src="https://img.shields.io/badge/GitHub-mishal--aljumaih-181717?style=for-the-badge&logo=github" alt="GitHub profile"> <a href="https://www.iau.edu.sa/en"><img src="https://desk.zoho.com/portal/api/publicImages/1470723000000612245?portalId=edbsn194224246297965fab7d12d7d4ac308504a402826a2d67f51ba40229827623d4" alt="Imam Abdulrahman Bin Faisal University"> </a>
-  
-
-
+  <a href="https://github.com/mishal-aljumaih"><img src="https://img.shields.io/badge/GitHub-mishal--aljumaih-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+  <a href="https://www.iau.edu.sa"><img src="https://img.shields.io/badge/IAU-255%2C255%2C255?style=flat-square&logo=google-scholar&logoColor=white" alt="IAU"></a>
+</p>
 
 *Building my skills through hands-on projects and coursework.*
 
