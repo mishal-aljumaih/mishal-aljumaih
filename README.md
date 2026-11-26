@@ -7,7 +7,7 @@
 <p>
   <a href="https://github.com/mishal-aljumaih"><img src="https://img.shields.io/badge/GitHub-mishal--aljumaih-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
   <a href="https://www.iau.edu.sa"><img src="https://img.shields.io/badge/IAU-255%2C255%2C255?style=flat-square&logo=google-scholar&logoColor=white" alt="IAU"></a>
-<a href="https://linkedin.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrA5ifAQv99Jbqisfq181RYAaBTVG88e2pRCiqi5t58w&s=10" height="28" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mishal-a-0a9644273/"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrA5ifAQv99Jbqisfq181RYAaBTVG88e2pRCiqi5t58w&s=10" height="28" alt="LinkedIn"></a>
 
 
 *Building my skills through hands-on projects and coursework.*
