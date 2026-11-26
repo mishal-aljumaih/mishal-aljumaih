@@ -5,12 +5,10 @@
 ### Computer Science Student · Web Development · Software Engineering
 
 <p>
-  <a href="https://github.com/mishal-aljumaih"><img src="https://img.shields.io/badge/GitHub-mishal--aljumaih-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
-  <img src="https://img.shields.io/badge/Focus-Web%20Development-2563EB?style=for-the-badge" alt="Focus: Web Development">
-  <img src="[https://img.shields.io/badge/ศึกษา-Imam%20Abdulrahman%20Bin%20Faisal%20University-0F766E?style=for-the-badge" alt](https://www.iau.edu.sa/sites/all/themes/uod_base/assets/images/dga_theme/logo.svg)="Imam Abdulrahman Bin Faisal University">
-  <img src="
-    ="Imam Abdulrahman Bin Faisal University">
-</p>
+  <a href="https://github.com/mishal-aljumaih"><img src="https://img.shields.io/badge/GitHub-mishal--aljumaih-181717?style=for-the-badge&logo=github" alt="GitHub profile"> <a href="https://www.iau.edu.sa/en"><img src="https://desk.zoho.com/portal/api/publicImages/1470723000000612245?portalId=edbsn194224246297965fab7d12d7d4ac308504a402826a2d67f51ba40229827623d4" alt="Imam Abdulrahman Bin Faisal University"> </a>
+  
+
+
 
 *Building my skills through hands-on projects and coursework.*
 
